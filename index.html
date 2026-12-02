@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>همّة</title>
+<style>
+@font-face{font-family:Cairo;font-weight:200 1000;font-display:swap;src:url(fonts/cairo-ar.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:200 1000;font-display:swap;src:url(fonts/cairo-lat.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Readex Pro';font-weight:160 700;font-display:swap;src:url(fonts/readex-ar.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Readex Pro';font-weight:160 700;font-display:swap;src:url(fonts/readex-lat.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+#fb{font-family:Tahoma,Arial,sans-serif;text-align:center;padding:40px 16px;color:#14213D;background:#EEF3F9;min-height:100vh;box-sizing:border-box}
+#fb h1{font-size:44px;margin:0 0 12px}#fb p{font-size:16px;margin:8px 0}#fb pre{direction:ltr;text-align:left;white-space:pre-wrap;font-size:11px;background:#fff;padding:8px;border-radius:8px;display:none}
+</style><link rel="stylesheet" href="main.css"></head><body>
+<div id="root"><div id="fb"><h1>همّة</h1><p id="fbm">جاري التحميل...</p><pre id="fbe"></pre></div></div>
+<noscript><div style="font-family:Tahoma,Arial;text-align:center;padding:30px">محتاجة تفعّلي JavaScript في المتصفح عشان الصفحة تشتغل.</div></noscript>
+<script>
+window.__hmErr=function(m){var a=document.getElementById('fbm'),b=document.getElementById('fbe');if(a&&document.getElementById('fb')){a.innerHTML='المتصفح مش قادر يفتح الصفحة. جربي تحدّثي المتصفح (Chrome) أو افتحيها من Chrome بدل متصفح تاني، وابعتيلي الرسالة اللي تحت.';b.style.display='block';b.textContent=m;}};
+window.onerror=function(m,s,l,c){window.__hmErr(String(m)+' @'+String(s).split('/').pop()+':'+l+':'+c);};
+setTimeout(function(){if(document.getElementById('fb')){window.__hmErr('timeout: app did not start (ua: '+navigator.userAgent+')');}},8000);
+</script>
+<script src="main.js"></script></body></html>
